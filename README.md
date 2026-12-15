@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**lokeshanon680-bot/lokeshanon680-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/profile-banner.png" alt="Lokesh - Full Stack Developer" width="100%" />
 
-Here are some ideas to get you started:
+<h3>🚀 Building full stack apps with the MERN stack</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:YOUR-EMAIL">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+## 👨‍💻 About Me
+- 🎓 B.E. CSE student, Class of 2028
+- 💼 Web dev internship @ Cognifyz IT Solutions
+- 🛠️ Currently building: **ShopSphere** (multi-vendor e-commerce)
+- 🎵 Built: **Paasa Paadal / SyncBeat** (real-time synced music app)
+
+## 🧰 Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,html,css,git,github,vscode" />
+</p>
+
+## 📊 GitHub Stats
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lokeshanon680-bot&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshanon680-bot&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
